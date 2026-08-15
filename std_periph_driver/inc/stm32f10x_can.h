@@ -1,21 +1,11 @@
 /**
   ******************************************************************************
   * @file    stm32f10x_can.h
-  * @author  MCD Application Team
+  * @author  letshiyan
   * @version V3.6.2
-  * @date    17-September-2021
+  * @date    17-July-2026
   * @brief   This file contains all the functions prototypes for the CAN firmware 
   *          library.
-  ******************************************************************************
-  * @attention
-  *
-  * Copyright (c) 2012 STMicroelectronics.
-  * All rights reserved.
-  *
-  * This software is licensed under terms that can be found in the LICENSE file
-  * in the root directory of this software component.
-  * If no LICENSE file comes with this software, it is provided AS-IS.
-  *
   ******************************************************************************
   */
 

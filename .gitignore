@@ -1,0 +1,20 @@
+# Keil MDK编译产物
+Objects/
+Listings/
+*.uvoptx
+*.uvgui
+*.uvgui.*
+*.bak
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+
+# 系统缓存
+Thumbs.db
+.DS_Store
+
+# 工具日志
+uv2csolution.log

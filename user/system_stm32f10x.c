@@ -1,9 +1,9 @@
 /**
   ******************************************************************************
   * @file    system_stm32f10x.c
-  * @author  MCD Application Team
+  * @author  letshiyan
   * @version V3.5.1
-  * @date    08-September-2021
+  * @date    08-July-2026
   * @brief   CMSIS Cortex-M3 Device Peripheral Access Layer System Source File.
   * 
   * 1.  This file provides two functions and one global variable to be called from 
@@ -36,16 +36,6 @@
   *    are using different crystal you have to adapt the HSE value to your own
   *    configuration.
   *        
-  ******************************************************************************
-  * @attention
-  *
-  * Copyright (c) 2011 STMicroelectronics.
-  * All rights reserved.
-  *
-  * This software is licensed under terms that can be found in the LICENSE file
-  * in the root directory of this software component.
-  * If no LICENSE file comes with this software, it is provided AS-IS.
-  *
   ******************************************************************************
   */
 

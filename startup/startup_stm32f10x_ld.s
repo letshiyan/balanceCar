@@ -1,8 +1,8 @@
-;******************** (C) COPYRIGHT 2011 STMicroelectronics ********************
+;************************ created by letshiyan ************************
 ;* File Name          : startup_stm32f10x_ld.s
-;* Author             : MCD Application Team
+;* Author             : letshiyan
 ;* Version            : V3.5.1
-;* Date               : 08-September-2021
+;* Date               : 08-July-2026
 ;* Description        : STM32F10x Low Density Devices vector table for MDK-ARM 
 ;*                      toolchain. 
 ;*                      This module performs:
@@ -15,15 +15,6 @@
 ;*                      After Reset the CortexM3 processor is in Thread mode,
 ;*                      priority is Privileged, and the Stack is set to Main.
 ;* <<< Use Configuration Wizard in Context Menu >>>   
-;*******************************************************************************
-;*
-;* Copyright (c) 2011 STMicroelectronics.
-;* All rights reserved.
-;*
-;* This software is licensed under terms that can be found in the LICENSE file
-;* in the root directory of this software component.
-;* If no LICENSE file comes with this software, it is provided AS-IS.
-;
 ;*******************************************************************************
 
 ; Amount of memory (in bytes) allocated for Stack

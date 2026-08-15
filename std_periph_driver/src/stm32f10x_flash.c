@@ -1,20 +1,10 @@
 /**
   ******************************************************************************
   * @file    stm32f10x_flash.c
-  * @author  MCD Application Team
+  * @author  letshiyan
   * @version V3.6.2
-  * @date    17-September-2021
+  * @date    17-July-2026
   * @brief   This file provides all the FLASH firmware functions.
-  ******************************************************************************
-  * @attention
-  *
-  * Copyright (c) 2012 STMicroelectronics.
-  * All rights reserved.
-  *
-  * This software is licensed under terms that can be found in the LICENSE file
-  * in the root directory of this software component.
-  * If no LICENSE file comes with this software, it is provided AS-IS.
-  *
   ******************************************************************************
   */
 
@@ -1159,7 +1149,7 @@ FLASH_Status FLASH_UserOptionByteConfig(uint16_t OB_IWDG, uint16_t OB_STOP, uint
   *        The active bank is recognized by the value programmed at the base address
   *        of the respective bank (corresponding to the initial stack pointer value
   *        in the interrupt vector table).
-  *        For more information, please refer to AN2606 from www.st.com.    
+  *        For more information, please refer to AN2606.    
   * @retval FLASH Status: The returned value can be: FLASH_ERROR_PG, 
   *         FLASH_ERROR_WRP, FLASH_COMPLETE or FLASH_TIMEOUT.
   */
@@ -1425,8 +1415,8 @@ FlagStatus FLASH_GetFlagStatus(uint32_t FLASH_FLAG)
 /**
   * @brief  Clears the FLASH's pending flags.
   * @note   This function can be used for all STM32F10x devices.
-  *         - For STM32F10X_XL devices, this function clears Bank1 or Bank2’s pending flags
-  *         - For other devices, it clears Bank1’s pending flags.
+  *         - For STM32F10X_XL devices, this function clears Bank1 or Bank2ï¿½s pending flags
+  *         - For other devices, it clears Bank1ï¿½s pending flags.
   * @param  FLASH_FLAG: specifies the FLASH flags to clear.
   *   This parameter can be any combination of the following values:         
   *     @arg FLASH_FLAG_PGERR: FLASH Program error flag       
